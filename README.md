@@ -1,6 +1,6 @@
 # NETWORK-TROUBLESHOOTING-LAB
 Basic Network Troubleshooting using Cisco Packet Tracer
-# Network Troubleshooting Lab
+
 
 ## Project Overview
 Created a basic LAN network using Cisco Packet Tracer to practice network connectivity and troubleshooting.
